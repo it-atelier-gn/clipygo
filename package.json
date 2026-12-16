@@ -28,7 +28,7 @@
     "svelte": "^5.57.2",
     "svelte-check": "^4.7.6",
     "typescript": "~6.0.2",
-    "vite": "^8.3.4"
+    "vite": "^8.4.4"
   },
   "overrides": {
     "postcss": "^8.5.18",
